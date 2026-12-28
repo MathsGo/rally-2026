@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a101a">
 <title>再来一板！我的 2026 乒乓球赛季</title>
-<meta name="description" content="14 个回合，68 秒。那天打到 20 平，赢下最后一球，我直接喊出了画面。">
+<meta name="description" content="14 个回合，68 秒。升降级比赛拿下最后一分，我喊完抽筋了。">
 <meta property="og:title" content="再来一板！我的 2026 乒乓球赛季">
 <meta property="og:type" content="website">
-<meta property="og:description" content="从 20 平到 22 比 20，我一嗓子喊出了画面。14 个回合，记住这一年。">
+<meta property="og:description" content="从 20 平到 22 比 20，我喊完抽筋了。14 个回合，记住这一年。">
 <meta property="og:image" content="https://mathsgo.github.io/rally-2026/poster.jpg">
 <meta property="og:url" content="https://mathsgo.github.io/rally-2026/">
 <meta name="robots" content="noindex,nofollow">
@@ -114,26 +114,93 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}#radar{max-width:
 }
 @media(max-width:365px){.moves b{font-size:.875rem}.moves button{gap:10px}#bars .row small{margin-left:5px;font-size:.81rem}#bars .flex{gap:4px}#bars .row strong{font-size:1.55rem}}
 @media(max-width:365px){footer{flex-direction:column;justify-content:center;gap:8px}nav .links{gap:9px}nav .links a{display:block;font-size:.8rem}#share{font-size:.8rem;gap:4px}}
+:root{--water:#58dbe3}
+h1 em{display:block}h1{font-size:clamp(1.48rem,2.1vw,1.96rem)}
+h2,h3{letter-spacing:-.02em}
+#tech{border-top:1px solid var(--line);padding:35px 0;scroll-margin:12px}
+#tech>p{max-width:56em}
+#tech .tiny,.tiny{font-size:.875rem;line-height:1.6;color:var(--fog);margin:7px 0}
+#tech .explain{margin:15px 0 6px;font-size:.965rem;line-height:1.7}
+#tech h3{line-height:1.4;font-size:1.32rem}
+#tech h4{margin:21px 0 0}
+#tech article{min-width:0}
+.duo,.groupgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:8%;row-gap:24px}
+.groupgrid[hidden]{display:none}
+.duo{margin:17px 0}
+.duo strong{font:bold italic 2.45rem/1.35 Arial;letter-spacing:-.05em;color:var(--green)}
+.duo>div:last-child strong{color:var(--water)}
+.duo>div:last-child i{background:var(--water)}
+.duo .rail{height:8px;margin:6px 0 5px}
+.duo span{font-size:.9rem;color:var(--fog)}
+summary{cursor:pointer;color:var(--green);font-weight:bold;font-size:.94rem;list-style:none;padding:11px 0}
+summary::-webkit-details-marker{display:none}
+summary::before{content:'+';display:inline-block;width:1.4em;font-family:Consolas,monospace}
+details[open]>summary:before{content:'−'}
+summary:focus-visible{outline:2px solid var(--coral)}
+.scope{margin-top:15px;padding:3px 0;border-block:1px solid var(--line)}
+.scope[open]{padding-bottom:18px}
+.scope .groupgrid{padding-top:10px}
+.topics{display:flex;gap:6px;margin:22px 0}
+.topics button{min-height:42px;padding:7px 25px;background:#172438;color:#d4dfeb;font-weight:bold;border-radius:3px;font-size:.96rem}
+.topics button[aria-pressed=true]{color:var(--base);background:var(--green)}
+table{font:inherit;font-size:.94rem;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 0 10px 8px;line-height:1.35}
+th:first-child{text-align:left;padding-left:0}
+thead th{font-size:.84rem;color:var(--fog);font-weight:500;white-space:nowrap}
+tbody th{font-weight:600}
+table td{white-space:nowrap}
+table small{display:block;color:var(--fog);font-size:.81rem;font-weight:400;margin-top:3px}
+tbody td:last-child b{color:var(--green)}
+tbody td:nth-child(2):not(:last-child) b{color:var(--water)}
+#tech .territory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #6c8499;border-bottom:3px solid #8eacbb;margin:15px 0 10px}
+.territory>div{background:rgba(88,219,227,var(--heat));text-align:center;padding:12px 0}
+.territory>div+div{border-left:1px solid #608093}
+.territory b{font-size:.94rem}
+.territory strong{display:block;font:bold italic 2rem/1.25 Arial;letter-spacing:-.035em;margin:2px 0}
+.territory span{display:block;font-size:.82rem;color:#d2e7ec}
+.spot{padding-top:6px}
+.spot img{display:block;width:100%;height:auto}
+.spot button{text-align:left;width:100%}
+#tech .spot .replay{margin-top:9px}
+#splits{margin-top:12px}
+#splits h3{font-size:1.05rem;margin:14px 0 4px}
+#numbers .skills{align-self:start}
+#numbers{align-items:start}
+#focus{margin-top:0}
+@media(min-width:1101px){#chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;margin-top:25px}.chapter{gap:9px;min-height:45px}.chapter b{font-size:.94rem}.chapter:after{display:none}}
+@media(max-width:940px){.duo,.groupgrid{column-gap:5%}table{font-size:.9rem}}
+@media(max-width:760px){
+#tech{padding:25px 0 20px}
+.duo .flex{display:block}.duo strong{display:block;font-size:2rem;margin-top:2px}.duo span{font-size:.81rem}
+.groupgrid{display:block}.groupgrid>*+*{margin-top:23px}
+.topics{width:100%;gap:4px}.topics button{flex:1;padding:8px 0;font-size:.89rem}
+#tech .group h3,#tech h3{font-size:1.18rem}
+nav .links{gap:13px}
+#tech .scope .groupgrid>*+*{margin-top:8px}
+}
+@media(max-width:410px){.brand svg{display:none}nav .links{gap:11px}.brand{gap:5px}}
+@media(max-width:365px){.brand{font-size:.84rem}nav .links a{font-size:.76rem}nav .links{gap:7px}.duo strong{font-size:1.79rem}.duo span{font-size:.77rem}table{font-size:.81rem}thead th,table small{font-size:.75rem}th,td{padding:10px 0 10px 4px}.topics button{font-size:.82rem}h1{font-size:1.38rem}}
+
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav><a class="brand" href="#watch" aria-label="回到集锦"><svg viewBox="0 0 52 32" aria-hidden="true"><g fill="#cfff25"><path d="M5 8h20l-5 5H0zM10 17h9l-5 5H5z"/><circle cx="34" cy="16" r="13"/></g><path d="M31 8a9 9 0 0 0-5 7" fill="none" stroke="#0a101a" stroke-width="2.8" stroke-linecap="round"/></svg>RALLY <i>2026</i></a>
-<div class="links"><a href="#numbers">全年战绩</a><button type="button" id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14 21 3m-8 0h8v8M9 5H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>分享</button></div></nav>
+<div class="links"><a href="#numbers">战绩</a><a href="#tech">技术统计</a><button type="button" id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14 21 3m-8 0h8v8M9 5H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>分享</button></div></nav>
 <main>
 <section class="hero" id="watch">
 <div>
 <div class="screen">
-<video id="film" playsinline webkit-playsinline x5-playsinline controls preload="metadata" poster="poster.jpg" src="rally.mp4?v=3" aria-label="再来一板，我的 2026 乒乓球集锦"></video>
+<video id="film" playsinline webkit-playsinline x5-playsinline controls preload="metadata" poster="poster.jpg" src="rally.mp4?v=4" aria-label="再来一板，我的 2026 乒乓球集锦"></video>
 <button type="button" id="cover" aria-label="播放完整集锦"><img src="poster.jpg" alt="再来一板 · 2026 年升降级赛点后的呐喊" width="1280" height="720"><span class="badge"><span></span><b>播放集锦</b></span></button>
 </div>
 <div class="meta"><b>14 个回合</b><i></i>01:08<i></i>赛场原声<button id="restart">从头播放</button></div>
-<div id="issue" role="status" hidden>当前浏览器没能直接播放。<a href="rally.mp4?v=3">打开视频</a></div>
+<div id="issue" role="status" hidden>当前浏览器没能直接播放。<a href="rally.mp4?v=4">打开视频</a></div>
 </div>
 <div class="story">
 <div class="eyebrow">MY SEASON &nbsp; / &nbsp; 2026</div>
-<h1>这一分，<em>喊出画面了。</em></h1>
-<p>四月的升降级赛，第二局打到 20 平。连拿两分之后，我跑出了镜头。还好，手机把那一声录下来了。</p>
+<h1>升降级比赛拿下最后一分，<em>我喊完抽筋了。</em></h1>
+<p>第二局打到 20 平，我连拿两分，直接跑出了镜头。还好，手机把那一声录下来了。</p>
 <div id="chapters" aria-label="跳到精彩回合"></div>
 </div></section>
 <section id="numbers" aria-label="赛季战绩和能力雷达">
@@ -142,16 +209,21 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}#radar{max-width:
 <h2>我的 42 场单打</h2>
 <p>14 张记分表里，我赢了 9 场。其中有 4 场，都是先丢一局，再连扳两局。</p>
 <div class="tabs" role="group" aria-label="选择统计时段"><button data-period="year" aria-pressed="true">全年</button><button data-period="first" aria-pressed="false">上半年</button><button data-period="second" aria-pressed="false">下半年</button></div>
-<div aria-live="polite" aria-atomic="true"><div id="bars"></div><p class="fine" id="note"></p></div>
+<div aria-live="polite" aria-atomic="true"><div id="bars"></div><p class="fine" id="note"></p></div><details id="splits"></details>
 </div>
 <div class="skills"><div class="eyebrow">PLAYER PROFILE</div><h2>我的六维能力雷达</h2>
 <p>根据比赛选段做的主观评价，每项满分 5 分。</p>
 <svg id="radar" viewBox="0 0 380 275" role="img" aria-label="录像主观自评，满分五分。发球三、接发二、正手进攻三、反手进攻二、步法还原二、战术选择三。"></svg>
 <a class="more" href="#footwork">看我的步伐回放 ↓</a></div>
 </section>
-<section id="focus"><button data-jump="21.1" aria-label="从 21 秒看慢放和底角特写"><img src="line.jpg?v=3" width="1280" height="720" loading="lazy" alt="蓝线标出斜线来球，黄绿色标出正手回球线路，左下角放大了反手底角" style="height:auto"></button>
+<section id="tech" aria-label="比赛技术统计">
+<div class="eyebrow">POINT BY POINT &nbsp; / &nbsp; 2026</div>
+<h2>我发球和接发球，差多少？</h2>
+<p>11 月能还原发接轮次的 3 场单打里，我发球时的得分率比接发时高了 12.1 个百分点。这里统计的是整分，发接失误和后续相持都算在内。</p>
+<div class="duo"><div><div class="flex"><b>发球轮得分率</b><strong>50.4%</strong></div><div class="rail"><i style="width:50.4%"></i></div><span>127 分里赢了 64 分</span></div><div><div class="flex"><b>接发轮得分率</b><strong>38.3%</strong></div><div class="rail"><i style="width:38.3%"></i></div><span>128 分里赢了 49 分</span></div></div><p class="tiny">这 255 分中，157 分有逐分记录，另 98 分按记分牌变化和发接轮次还原。全年 42 场都有局分，只有部分场次记录了具体打法。</p><details class="scope"><summary>扩大到 6 场、395 分，结果会变吗？</summary><div class="groupgrid"><article><h3>3 月和 11 月的 4 场完整比赛及另 2 场的第二局</h3><table aria-label="六场发接得分范围"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">发球轮<small>15 分待定</small></th><td><b>42.1–47.7%</b><small>83–94 / 197</small></td></tr><tr><th scope="row">接发轮<small>18 分待定</small></th><td><b>37.9–43.4%</b><small>75–86 / 198</small></td></tr></tbody></table><p class="explain">其中 33 分知道谁发球，但看不清谁赢了。按各局终分推算，发球轮最多能赢 94 分，接发轮最多能赢 86 分。两个上限不能同时出现，两个区间也有重叠。</p><p class="tiny">以下技术统计各用对应的标注样本，同一分可以同时出现在落点、动作和比分统计中。另有一场只记录接发来球分布，单列在「落点」里。</p></article><article><details><summary>查看这 6 场各自的发接得分率</summary><h4>整场一</h4><table aria-label="整场一"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">发球轮</th><td><b>40.0%</b><small>14 / 35</small></td></tr><tr><th scope="row">接发轮</th><td><b>41.7%</b><small>15 / 36</small></td></tr></tbody></table><h4>整场二</h4><table aria-label="整场二"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">发球轮</th><td><b>57.8%</b><small>26 / 45</small></td></tr><tr><th scope="row">接发轮</th><td><b>31.7%</b><small>13 / 41</small></td></tr></tbody></table><h4>整场三 · 轮次还原</h4><table aria-label="整场三 · 轮次还原"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">发球轮</th><td><b>51.1%</b><small>24 / 47</small></td></tr><tr><th scope="row">接发轮</th><td><b>41.2%</b><small>21 / 51</small></td></tr></tbody></table><h4>整场四</h4><table aria-label="整场四"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">发球轮<small>7 分待定</small></th><td><b>26.5–44.1%</b><small>9–15 / 34</small></td></tr><tr><th scope="row">接发轮<small>10 分待定</small></th><td><b>32.4–50.0%</b><small>11–17 / 34</small></td></tr></tbody></table><h4>另场一 · 第二局</h4><table aria-label="另场一 · 第二局"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">发球轮<small>5 分待定</small></th><td><b>25.0–50.0%</b><small>4–8 / 16</small></td></tr><tr><th scope="row">接发轮<small>7 分待定</small></th><td><b>35.0–55.0%</b><small>7–11 / 20</small></td></tr></tbody></table><h4>另场二 · 第二局</h4><table aria-label="另场二 · 第二局"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">发球轮<small>3 分待定</small></th><td><b>30.0–35.0%</b><small>6–7 / 20</small></td></tr><tr><th scope="row">接发轮<small>1 分待定</small></th><td><b>50.0–56.3%</b><small>8–9 / 16</small></td></tr></tbody></table></details></article></div></details><div class="topics" role="group" aria-label="选择技术项目"><button data-topic="serve" aria-pressed="true" aria-controls="panel-serve">发球</button><button data-topic="zone" aria-pressed="false" aria-controls="panel-zone">落点</button><button data-topic="return" aria-pressed="false" aria-controls="panel-return">接发</button><button data-topic="third" aria-pressed="false" aria-controls="panel-third">第三板</button><button data-topic="score" aria-pressed="false" aria-controls="panel-score">比分</button></div><div class="groupgrid panel" id="panel-serve"><article class="group" id="g-follow"><h3>哪种发球更有效</h3><p class="tiny">两场共 80 发，按收拍动作区分</p><table aria-label="哪种发球更有效"><thead><tr><th>分类</th><th>对手没接回</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">第二场 · 低位横收</th><td><b>13.5%</b><small>5 / 37</small></td><td><b>59.5%</b><small>22 / 37</small></td></tr><tr><th scope="row">第二场 · 向上收拍</th><td><b>50.0%</b><small>3 / 6</small></td><td><b>66.7%</b><small>4 / 6</small></td></tr><tr><th scope="row">第二场 · 遮挡</th><td><b>0.0%</b><small>0 / 2</small></td><td><b>0.0%</b><small>0 / 2</small></td></tr><tr><th scope="row">第一场 · 低位横收</th><td><b>0.0%</b><small>0 / 35</small></td><td><b>40.0%</b><small>14 / 35</small></td></tr></tbody></table><p class="explain">同一位对手，向上收拍的 6 球里他没接回 3 球，低位横收的 37 球里他没接回 5 球。向上收拍值得再试，但 6 次还不足以选出全年最有效的发球。只看收拍也无法判断旋转。</p></article><article class="group" id="g-stance"><h3>发球站位</h3><p class="tiny">第二场的 45 次发球</p><table aria-label="发球站位"><thead><tr><th>分类</th><th>对手没接回</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">偏反手</th><td><b>13.3%</b><small>4 / 30</small></td><td><b>56.7%</b><small>17 / 30</small></td></tr><tr><th scope="row">中路附近或偏正手</th><td><b>21.4%</b><small>3 / 14</small></td><td><b>57.1%</b><small>8 / 14</small></td></tr><tr><th scope="row">反手至中路之间</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>100.0%</b><small>1 / 1</small></td></tr></tbody></table><p class="explain">按发球前身体所在的位置分组，不能据此推断球落在哪儿。两种常用站位的整分得分率很接近。</p></article></div><div class="groupgrid panel" id="panel-zone" hidden><article class="group" id="g-serveZone"><h3>我的发球落点</h3><p class="tiny">3 场中有落点记录的 4 局，共 70 发</p><div class="territory"><div style="--heat:0.11753846153846154"><b>正手</b><strong>11</strong><span>其中短球 8</span></div><div style="--heat:0.2326153846153846"><b>中路</b><strong>33</strong><span>其中短球 19</span></div><div style="--heat:0.16984615384615387"><b>反手</b><strong>21</strong><span>其中短球 6</span></div></div><p class="tiny">按接球人视角合计 65 个可辨落点，短球已计入对应方向。</p><table aria-label="我的发球落点"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">中路短<small>3 分待定</small></th><td><b>47.4–63.2%</b><small>9–12 / 19</small></td></tr><tr><th scope="row">反手位<small>2 分待定</small></th><td><b>20.0–33.3%</b><small>3–5 / 15</small></td></tr><tr><th scope="row">中路<small>5 分待定</small></th><td><b>21.4–50.0%</b><small>3–7 / 14</small></td></tr><tr><th scope="row">正手短<small>2 分待定</small></th><td><b>12.5–25.0%</b><small>1–2 / 8</small></td></tr><tr><th scope="row">反手短<small>2 分待定</small></th><td><b>33.3–66.7%</b><small>2–4 / 6</small></td></tr><tr><th scope="row">正手位</th><td><b>33.3%</b><small>1 / 3</small></td></tr><tr><th scope="row">方向不清<small>1 分待定</small></th><td><b>0.0–33.3%</b><small>0–1 / 3</small></td></tr><tr><th scope="row">未过网</th><td><b>0.0%</b><small>0 / 2</small></td></tr></tbody></table><p class="explain">按接球人站位粗分。未标短球的方向不代表长球。两次明确发球下网单列。中路短 19 球中有 18 球来自同一局。</p><p class="tiny">待定分的胜负看不清。区间按逐局终分推算，上下限不能跨行相加。</p><details><summary>分局查看</summary><h4>3 月 · 第二局</h4><table aria-label="3 月 · 第二局"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">中路<small>2 分待定</small></th><td><b>28.6–57.1%</b><small>2–4 / 7</small></td></tr><tr><th scope="row">反手位<small>1 分待定</small></th><td><b>16.7–33.3%</b><small>1–2 / 6</small></td></tr><tr><th scope="row">反手短<small>2 分待定</small></th><td><b>0.0–100.0%</b><small>0–2 / 2</small></td></tr><tr><th scope="row">中路短</th><td><b>100.0%</b><small>1 / 1</small></td></tr></tbody></table><h4>11 月第一场 · 第二局</h4><table aria-label="11 月第一场 · 第二局"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手位<small>1 分待定</small></th><td><b>25.0–37.5%</b><small>2–3 / 8</small></td></tr><tr><th scope="row">中路<small>2 分待定</small></th><td><b>25.0–50.0%</b><small>1–2 / 4</small></td></tr><tr><th scope="row">反手短</th><td><b>50.0%</b><small>2 / 4</small></td></tr><tr><th scope="row">正手位</th><td><b>33.3%</b><small>1 / 3</small></td></tr><tr><th scope="row">未过网</th><td><b>0.0%</b><small>0 / 1</small></td></tr></tbody></table><h4>11 月另一场 · 第一局</h4><table aria-label="11 月另一场 · 第一局"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">正手短<small>2 分待定</small></th><td><b>12.5–25.0%</b><small>1–2 / 8</small></td></tr><tr><th scope="row">中路</th><td><b>0.0%</b><small>0 / 2</small></td></tr><tr><th scope="row">方向不清</th><td><b>0.0%</b><small>0 / 2</small></td></tr><tr><th scope="row">反手位</th><td><b>0.0%</b><small>0 / 1</small></td></tr><tr><th scope="row">未过网</th><td><b>0.0%</b><small>0 / 1</small></td></tr></tbody></table><h4>11 月另一场 · 第二局</h4><table aria-label="11 月另一场 · 第二局"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">中路短<small>3 分待定</small></th><td><b>44.4–61.1%</b><small>8–11 / 18</small></td></tr><tr><th scope="row">中路<small>1 分待定</small></th><td><b>0.0–100.0%</b><small>0–1 / 1</small></td></tr><tr><th scope="row">方向不清<small>1 分待定</small></th><td><b>0.0–100.0%</b><small>0–1 / 1</small></td></tr></tbody></table></details></article><article class="group" id="g-receiveZone"><h3>我接到的发球</h3><p class="tiny">同样 4 局，共 70 次接发机会</p><div class="territory"><div style="--heat:0.18"><b>正手</b><strong>24</strong><span>其中短球 3</span></div><div style="--heat:0.08"><b>中路</b><strong>4</strong><span>其中短球 1</span></div><div style="--heat:0.26"><b>反手</b><strong>40</strong><span>其中短球 9</span></div></div><p class="tiny">按接球人视角合计 68 个可辨落点，短球已计入对应方向。</p><table aria-label="我接到的发球"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手位<small>7 分待定</small></th><td><b>74.1%</b><small>20 / 27</small></td><td><b>35.5–58.1%</b><small>11–18 / 31</small></td></tr><tr><th scope="row">正手位<small>6 分待定</small></th><td><b>77.8%</b><small>14 / 18</small></td><td><b>38.1–61.9%</b><small>8–13 / 21</small></td></tr><tr><th scope="row">反手短<small>3 分待定</small></th><td><b>100.0%</b><small>9 / 9</small></td><td><b>44.4–77.8%</b><small>4–7 / 9</small></td></tr><tr><th scope="row">中路<small>2 分待定</small></th><td><b>100.0%</b><small>2 / 2</small></td><td><b>33.3–100.0%</b><small>1–3 / 3</small></td></tr><tr><th scope="row">正手短</th><td><b>33.3%</b><small>1 / 3</small></td><td><b>0.0%</b><small>0 / 3</small></td></tr><tr><th scope="row">中路短</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>100.0%</b><small>1 / 1</small></td></tr><tr><th scope="row">未过网</th><td>—</td><td><b>100.0%</b><small>1 / 1</small></td></tr><tr><th scope="row">方向不清</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>0.0%</b><small>0 / 1</small></td></tr></tbody></table><p class="explain">区域按我的站位划分。对手发球未过网计入这一分，未计入接发上台率。方向与接球时用的正反手分开记。</p><p class="tiny">待定分的胜负看不清。区间按逐局终分推算，上下限不能跨行相加。</p><details><summary>分局查看</summary><h4>3 月 · 第二局</h4><table aria-label="3 月 · 第二局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手位<small>4 分待定</small></th><td><b>66.7%</b><small>4 / 6</small></td><td><b>12.5–62.5%</b><small>1–5 / 8</small></td></tr><tr><th scope="row">正手位<small>1 分待定</small></th><td><b>75.0%</b><small>3 / 4</small></td><td><b>40.0–60.0%</b><small>2–3 / 5</small></td></tr><tr><th scope="row">反手短<small>2 分待定</small></th><td><b>100.0%</b><small>3 / 3</small></td><td><b>33.3–100.0%</b><small>1–3 / 3</small></td></tr><tr><th scope="row">中路短</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>100.0%</b><small>1 / 1</small></td></tr><tr><th scope="row">中路</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>100.0%</b><small>1 / 1</small></td></tr><tr><th scope="row">未过网</th><td>—</td><td><b>100.0%</b><small>1 / 1</small></td></tr><tr><th scope="row">正手短</th><td><b>0.0%</b><small>0 / 1</small></td><td><b>0.0%</b><small>0 / 1</small></td></tr></tbody></table><h4>11 月第一场 · 第二局</h4><table aria-label="11 月第一场 · 第二局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手位</th><td><b>88.9%</b><small>8 / 9</small></td><td><b>44.4%</b><small>4 / 9</small></td></tr><tr><th scope="row">反手短<small>1 分待定</small></th><td><b>100.0%</b><small>6 / 6</small></td><td><b>50.0–66.7%</b><small>3–4 / 6</small></td></tr><tr><th scope="row">正手位</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>100.0%</b><small>1 / 1</small></td></tr></tbody></table><h4>11 月另一场 · 第一局</h4><table aria-label="11 月另一场 · 第一局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手位<small>1 分待定</small></th><td><b>71.4%</b><small>5 / 7</small></td><td><b>62.5–75.0%</b><small>5–6 / 8</small></td></tr><tr><th scope="row">正手位<small>2 分待定</small></th><td><b>25.0%</b><small>1 / 4</small></td><td><b>16.7–33.3%</b><small>1–2 / 6</small></td></tr><tr><th scope="row">中路<small>1 分待定</small></th><td>—</td><td><b>0.0–100.0%</b><small>0–1 / 1</small></td></tr></tbody></table><h4>11 月另一场 · 第二局</h4><table aria-label="11 月另一场 · 第二局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">正手位<small>3 分待定</small></th><td><b>100.0%</b><small>9 / 9</small></td><td><b>44.4–77.8%</b><small>4–7 / 9</small></td></tr><tr><th scope="row">反手位<small>2 分待定</small></th><td><b>60.0%</b><small>3 / 5</small></td><td><b>16.7–50.0%</b><small>1–3 / 6</small></td></tr><tr><th scope="row">正手短</th><td><b>50.0%</b><small>1 / 2</small></td><td><b>0.0%</b><small>0 / 2</small></td></tr><tr><th scope="row">方向不清</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>0.0%</b><small>0 / 1</small></td></tr><tr><th scope="row">中路<small>1 分待定</small></th><td><b>100.0%</b><small>1 / 1</small></td><td><b>0.0–100.0%</b><small>0–1 / 1</small></td></tr></tbody></table></details></article><article class="group" id="g-placement"><h3>对手发到哪里</h3><p class="tiny">另一场的全部 50 次接发机会</p><table aria-label="对手发到哪里"><thead><tr><th>分类</th><th>占比</th></tr></thead><tbody><tr><th scope="row">反手侧</th><td><b>52.0%</b><small>26 / 50</small></td></tr><tr><th scope="row">正手侧</th><td><b>22.0%</b><small>11 / 50</small></td></tr><tr><th scope="row">中路附近</th><td><b>18.0%</b><small>9 / 50</small></td></tr><tr><th scope="row">无可辨有效落点</th><td><b>8.0%</b><small>4 / 50</small></td></tr></tbody></table><p class="explain">4 次没有可辨落点，包括对方 3 次发球失误和 1 次遮挡。第二局标作正手短或偏短的 5 球都接上台并赢分，其余 45 球未逐一记录得失。此场只看分布，不并入发接得分率。</p><button class="replay" data-jump="37.0667">看两次正手短抢接</button><details><summary>分局查看</summary><h4>第一局</h4><table aria-label="第一局"><thead><tr><th>分类</th><th>占比</th></tr></thead><tbody><tr><th scope="row">反手侧</th><td><b>50.0%</b><small>10 / 20</small></td></tr><tr><th scope="row">正手侧</th><td><b>30.0%</b><small>6 / 20</small></td></tr><tr><th scope="row">中路附近</th><td><b>15.0%</b><small>3 / 20</small></td></tr><tr><th scope="row">无可辨有效落点</th><td><b>5.0%</b><small>1 / 20</small></td></tr></tbody></table><h4>第二局</h4><table aria-label="第二局"><thead><tr><th>分类</th><th>占比</th></tr></thead><tbody><tr><th scope="row">反手侧</th><td><b>55.0%</b><small>11 / 20</small></td></tr><tr><th scope="row">正手侧</th><td><b>25.0%</b><small>5 / 20</small></td></tr><tr><th scope="row">中路附近</th><td><b>15.0%</b><small>3 / 20</small></td></tr><tr><th scope="row">无可辨有效落点</th><td><b>5.0%</b><small>1 / 20</small></td></tr></tbody></table><h4>决胜局</h4><table aria-label="决胜局"><thead><tr><th>分类</th><th>占比</th></tr></thead><tbody><tr><th scope="row">反手侧</th><td><b>50.0%</b><small>5 / 10</small></td></tr><tr><th scope="row">中路附近</th><td><b>30.0%</b><small>3 / 10</small></td></tr><tr><th scope="row">无可辨有效落点</th><td><b>20.0%</b><small>2 / 10</small></td></tr></tbody></table></details></article><div class="spot"><button data-jump="55.0333"><img src="short.jpg" width="1280" height="720" alt="回看反手位直线短球的第一跳和对手扑救" loading="lazy"><b class="replay">00:55　这记直线，落点够刁吧？</b></button></div></div><div class="groupgrid panel" id="panel-return" hidden><article class="group" id="g-shots"><h3>接发技术</h3><p class="tiny">4 局的 70 次接发机会</p><table aria-label="接发技术"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手主动<small>5 分待定</small></th><td><b>79.2%</b><small>19 / 24</small></td><td><b>42.3–61.5%</b><small>11–16 / 26</small></td></tr><tr><th scope="row">正手主动<small>6 分待定</small></th><td><b>54.5%</b><small>6 / 11</small></td><td><b>21.4–57.1%</b><small>3–8 / 14</small></td></tr><tr><th scope="row">反手控制<small>5 分待定</small></th><td><b>90.0%</b><small>9 / 10</small></td><td><b>33.3–66.7%</b><small>4–8 / 12</small></td></tr><tr><th scope="row">正手控制</th><td><b>90.0%</b><small>9 / 10</small></td><td><b>50.0%</b><small>5 / 10</small></td></tr><tr><th scope="row">动作不清<small>2 分待定</small></th><td><b>83.3%</b><small>5 / 6</small></td><td><b>28.6–57.1%</b><small>2–4 / 7</small></td></tr><tr><th scope="row">对手发球失误</th><td>—</td><td><b>100.0%</b><small>1 / 1</small></td></tr></tbody></table><p class="explain">只看第二板，能判断的 61 球里，我接上台 48 球（78.7%）。另有 8 球看不清，1 球对手发球失误。赢下整分还要看后续相持。</p><button class="replay" data-jump="42.1">看连续反手</button><p class="tiny">待定分的胜负看不清。区间按逐局终分推算，上下限不能跨行相加。</p><details><summary>分局查看</summary><h4>3 月 · 第二局</h4><table aria-label="3 月 · 第二局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手主动<small>4 分待定</small></th><td><b>71.4%</b><small>5 / 7</small></td><td><b>22.2–66.7%</b><small>2–6 / 9</small></td></tr><tr><th scope="row">正手主动<small>1 分待定</small></th><td><b>33.3%</b><small>1 / 3</small></td><td><b>25.0–50.0%</b><small>1–2 / 4</small></td></tr><tr><th scope="row">反手控制<small>2 分待定</small></th><td><b>100.0%</b><small>3 / 3</small></td><td><b>33.3–100.0%</b><small>1–3 / 3</small></td></tr><tr><th scope="row">正手控制</th><td><b>100.0%</b><small>2 / 2</small></td><td><b>50.0%</b><small>1 / 2</small></td></tr><tr><th scope="row">动作不清</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>100.0%</b><small>1 / 1</small></td></tr><tr><th scope="row">对手发球失误</th><td>—</td><td><b>100.0%</b><small>1 / 1</small></td></tr></tbody></table><h4>11 月第一场 · 第二局</h4><table aria-label="11 月第一场 · 第二局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手主动<small>1 分待定</small></th><td><b>92.3%</b><small>12 / 13</small></td><td><b>53.8–61.5%</b><small>7–8 / 13</small></td></tr><tr><th scope="row">反手控制</th><td><b>100.0%</b><small>2 / 2</small></td><td><b>0.0%</b><small>0 / 2</small></td></tr><tr><th scope="row">正手主动</th><td><b>100.0%</b><small>1 / 1</small></td><td><b>100.0%</b><small>1 / 1</small></td></tr></tbody></table><h4>11 月另一场 · 第一局</h4><table aria-label="11 月另一场 · 第一局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手控制<small>2 分待定</small></th><td><b>100.0%</b><small>3 / 3</small></td><td><b>60.0–80.0%</b><small>3–4 / 5</small></td></tr><tr><th scope="row">反手主动</th><td><b>50.0%</b><small>2 / 4</small></td><td><b>50.0%</b><small>2 / 4</small></td></tr><tr><th scope="row">正手主动<small>2 分待定</small></th><td><b>0.0%</b><small>0 / 2</small></td><td><b>0.0–25.0%</b><small>0–1 / 4</small></td></tr><tr><th scope="row">正手控制</th><td><b>50.0%</b><small>1 / 2</small></td><td><b>50.0%</b><small>1 / 2</small></td></tr></tbody></table><h4>11 月另一场 · 第二局</h4><table aria-label="11 月另一场 · 第二局"><thead><tr><th>分类</th><th>接发上台率</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">正手控制</th><td><b>100.0%</b><small>6 / 6</small></td><td><b>50.0%</b><small>3 / 6</small></td></tr><tr><th scope="row">动作不清<small>2 分待定</small></th><td><b>80.0%</b><small>4 / 5</small></td><td><b>16.7–50.0%</b><small>1–3 / 6</small></td></tr><tr><th scope="row">正手主动<small>3 分待定</small></th><td><b>80.0%</b><small>4 / 5</small></td><td><b>20.0–80.0%</b><small>1–4 / 5</small></td></tr><tr><th scope="row">反手控制<small>1 分待定</small></th><td><b>50.0%</b><small>1 / 2</small></td><td><b>0.0–50.0%</b><small>0–1 / 2</small></td></tr></tbody></table></details></article><article class="group" id="g-contact"><h3>接发处理侧</h3><p class="tiny">两场完整逐分记录，共 77 次接发</p><table aria-label="接发处理侧"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">反手侧</th><td><b>30.8%</b><small>12 / 39</small></td></tr><tr><th scope="row">正手侧</th><td><b>41.7%</b><small>15 / 36</small></td></tr><tr><th scope="row">不明</th><td><b>50.0%</b><small>1 / 2</small></td></tr></tbody></table><p class="explain">按接发时记录的处理侧分组，可能包含对手发球失误。不能把处理侧当成发球落点。</p></article></div><div class="groupgrid panel" id="panel-third" hidden><article class="group" id="g-third"><h3>发球后的第三板</h3><p class="tiny">第一场的 35 次发球全部被接回</p><table aria-label="发球后的第三板"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">正手</th><td><b>56.0%</b><small>14 / 25</small></td></tr><tr><th scope="row">反手</th><td><b>0.0%</b><small>0 / 7</small></td></tr><tr><th scope="row">不明</th><td><b>0.0%</b><small>0 / 3</small></td></tr></tbody></table><p class="explain">按第三板用正手或反手处理分组。反手起手的 7 分都输了，其中只有 1 分直接断在第三板。</p><button class="replay" data-jump="60.3333">看一板正手抢攻</button></article><div class="spot"><button data-jump="60.3333"><img src="attack.jpg" width="640" height="360" alt="回看正手第三板强攻" loading="lazy"><b class="replay">01:00　发完球，正手抢下一板</b></button></div></div><div class="groupgrid panel" id="panel-score" hidden><article class="group" id="g-score"><h3>不同比分下的表现</h3><p class="tiny">两场完整逐分记录，共 157 分</p><table aria-label="不同比分下的表现"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">落后</th><td><b>44.7%</b><small>42 / 94</small></td></tr><tr><th scope="row">领先</th><td><b>42.9%</b><small>15 / 35</small></td></tr><tr><th scope="row">平分</th><td><b>39.3%</b><small>11 / 28</small></td></tr></tbody></table><p class="explain">按每一分开始前的局内比分分组。平分包含每局开局的 0 比 0。</p><details><summary>按发接轮次查看</summary><h4>我的发球轮</h4><table aria-label="我的发球轮"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">落后</th><td><b>58.0%</b><small>29 / 50</small></td></tr><tr><th scope="row">领先</th><td><b>35.3%</b><small>6 / 17</small></td></tr><tr><th scope="row">平分</th><td><b>38.5%</b><small>5 / 13</small></td></tr></tbody></table><h4>我的接发轮</h4><table aria-label="我的接发轮"><thead><tr><th>分类</th><th>整分得分率</th></tr></thead><tbody><tr><th scope="row">落后</th><td><b>29.5%</b><small>13 / 44</small></td></tr><tr><th scope="row">领先</th><td><b>50.0%</b><small>9 / 18</small></td></tr><tr><th scope="row">平分</th><td><b>40.0%</b><small>6 / 15</small></td></tr></tbody></table></details></article><article class="group"><h3>先丢一局，还有机会吗？</h3><p class="tiny">全年 42 场单打，按首局结果分组</p><div id="openers"></div><p class="explain">9 场胜利中，5 场直落两局，另外 4 场全都先丢一局，再连扳两局。</p></article></div></section>
+<section id="focus"><button data-jump="21.1" aria-label="从 21 秒看慢放和底角特写"><img src="line.jpg?v=4" width="1280" height="720" loading="lazy" alt="蓝线标出斜线来球，黄绿色标出正手回球线路，左下角放大了反手底角" style="height:auto"></button>
 <div><div class="eyebrow">DOWN THE LINE &nbsp; / &nbsp; 00:18</div>
-<h2>这板直线是怎么打的？</h2>
+<h2>17 比 20，赛点也敢变线。</h2>
 <p>不记得我是蒙的，还是当时主动想变直线。</p>
 <p>我鲜有落点意识，比赛老忘记变线。偏偏对方拿到赛点，我这一板就奔着他的反手底角去了。</p>
 <button class="replay" data-jump="18.5">看原速和慢放</button>
@@ -161,15 +233,15 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}#radar{max-width:
 <p>我要是能给对手这么大角度，他们指定没招。<strong>加强落点意识！</strong></p>
 <div class="moves">
 <button data-jump="10.1667"><img src="wings.jpg" alt="" width="640" height="360" loading="lazy"><b><i>00:10</i>两翼来回跑</b></button>
-<button data-jump="26"><img src="recover.jpg" alt="" width="640" height="360" loading="lazy"><b><i>00:26</i>扑正手，再回位</b></button>
 <button data-jump="30.0333"><img src="counter.jpg" alt="" width="640" height="360" loading="lazy"><b><i>00:30</i>救回大角，再反攻</b></button>
+<button data-jump="46.7"><img src="recover.jpg?v=4" alt="" width="640" height="360" loading="lazy"><b><i>00:46</i>跨正手，折回反手</b></button>
 </div></section>
-<div class="next"><b>下一场</b>反手连压几板，等对面站住了，试试突然变直线。<button data-jump="43.9667" class="replay">看这几板反手</button></div>
+<div class="next"><b>下一场</b>反手连压几板，等对面站住了，试试突然变直线。<button data-jump="42.1" class="replay">看这几板反手</button></div>
 </main><footer><span>2026 &nbsp; / &nbsp; 我的乒乓球赛季</span><button data-jump="10.1667">再看一次两翼扑救</button></footer>
 </div><div id="notice" role="status"></div>
 <script>
 const $=id=>document.getElementById(id);
-const video=$('film'),cover=$('cover'),chapters=[[0.0, "赛点呐喊"], [5.1333, "听听 D09C"], [10.1667, "两翼扑救"], [18.5, "直线救赛点"], [26.0, "扑完再攻"], [37.0667, "正手短挑打"], [43.9667, "反手压制"], [53.5333, "再打直线"]];
+const video=$('film'),cover=$('cover'),chapters=[[0.0, "赛点呐喊"], [5.1333, "听听 D09C"], [10.1667, "两翼扑救"], [18.5, "赛点变线"], [26.0, "扑完再攻"], [37.0667, "正手抢短"], [42.1, "反手压制"], [46.7, "两翼折返"], [55.0333, "直线短球"], [63.8667, "第四板抢攻"]];
 const tm=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor((t+.04)%60)).padStart(2,'0');
 let waiting=null;
 function play(t,scroll=true){
@@ -188,17 +260,18 @@ cover.onclick=()=>play(0,false);$('restart').onclick=()=>play(0);
 chapters.forEach(([t,s],i)=>{const b=document.createElement('button');b.className='chapter'+(i?'':' active');b.innerHTML='<i>'+tm(t)+'</i><b>'+s+'</b>';b.onclick=()=>play(t);$('chapters').append(b)});
 video.ontimeupdate=()=>Array.from($('chapters').children).forEach((el,j)=>el.classList.toggle('active',video.currentTime+.02>=chapters[j][0]&&(!chapters[j+1]||video.currentTime+.02<chapters[j+1][0])));
 document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>play(Number(b.dataset.jump)));
-const stats={"year":{"matches":42,"wins":9,"games":98,"gameWins":28,"deciding":14,"decidingWins":4,"comebacks":4,"firstGameWins":7,"secondGameWins":17,"opponents":29,"sheets":14},"first":{"matches":21,"wins":3,"games":49,"gameWins":12,"deciding":7,"decidingWins":1,"comebacks":1,"firstGameWins":3,"secondGameWins":8,"opponents":18,"sheets":7},"second":{"matches":21,"wins":6,"games":49,"gameWins":16,"deciding":7,"decidingWins":3,"comebacks":3,"firstGameWins":4,"secondGameWins":9,"opponents":19,"sheets":7}};
+const stats={"year":{"breakdown":{"venue":[{"label":"主","n":30,"w":7,"g":70,"gw":21},{"label":"客","n":12,"w":2,"g":28,"gw":7}],"event":[{"label":"二级","n":27,"w":2,"g":64,"gw":13},{"label":"升降级","n":3,"w":2,"g":7,"gw":4},{"label":"杯赛","n":3,"w":1,"g":7,"gw":2},{"label":"三级","n":9,"w":4,"g":20,"gw":9}]},"pointsWon":1415,"pointsLost":1811,"tightGames":19,"tightWins":12,"matches":42,"wins":9,"games":98,"gameWins":28,"deciding":14,"decidingWins":4,"comebacks":4,"firstGameWins":7,"secondGameWins":17,"opponents":29,"sheets":14},"first":{"breakdown":{"venue":[{"label":"主","n":15,"w":3,"g":35,"gw":10},{"label":"客","n":6,"w":0,"g":14,"gw":2}],"event":[{"label":"二级","n":18,"w":1,"g":42,"gw":8},{"label":"升降级","n":3,"w":2,"g":7,"gw":4}]},"pointsWon":685,"pointsLost":915,"tightGames":9,"tightWins":5,"matches":21,"wins":3,"games":49,"gameWins":12,"deciding":7,"decidingWins":1,"comebacks":1,"firstGameWins":3,"secondGameWins":8,"opponents":18,"sheets":7},"second":{"breakdown":{"venue":[{"label":"主","n":15,"w":4,"g":35,"gw":11},{"label":"客","n":6,"w":2,"g":14,"gw":5}],"event":[{"label":"杯赛","n":3,"w":1,"g":7,"gw":2},{"label":"三级","n":9,"w":4,"g":20,"gw":9},{"label":"二级","n":9,"w":1,"g":22,"gw":5}]},"pointsWon":730,"pointsLost":896,"tightGames":10,"tightWins":7,"matches":21,"wins":6,"games":49,"gameWins":16,"deciding":7,"decidingWins":3,"comebacks":3,"firstGameWins":4,"secondGameWins":9,"opponents":19,"sheets":7}};
 function setStats(period){
  const s=stats[period];
  document.querySelectorAll('[data-period]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.period===period)));
- const records=[['单打胜率',s.wins,s.matches],['局胜率',s.gameWins,s.games],['决胜局胜率',s.decidingWins,s.deciding]];
+ const records=[['单打胜率',s.wins,s.matches],['局胜率',s.gameWins,s.games],['决胜局胜率',s.decidingWins,s.deciding],['总得分率',s.pointsWon,s.pointsWon+s.pointsLost]];
  $('bars').innerHTML=records.map(([name,m,n])=>{
   const pct=(100*m/n).toFixed(1)+'%';
-  return '<div class="row"><div class="flex"><div><b>'+name+'</b><small>'+m+' 胜 '+(n-m)+' 负</small></div><strong>'+pct+'</strong></div><div class="rail" aria-hidden="true"><i style="width:'+pct+'"></i></div></div>';
+  return '<div class="row"><div class="flex"><div><b>'+name+'</b><small>'+(name==='总得分率'?'得 '+m+' 分，失 '+(n-m)+' 分':m+' 胜 '+(n-m)+' 负')+'</small></div><strong>'+pct+'</strong></div><div class="rail" aria-hidden="true"><i style="width:'+pct+'"></i></div></div>';
  }).join('');
  const which={year:'全年',first:'上半年',second:'下半年'}[period];
- $('note').textContent=which+'有记录的 '+s.matches+' 场单打，共 '+s.games+' 局。首局赢了 '+s.firstGameWins+' 次，第二局赢了 '+s.secondGameWins+' 次。';
+ showSplits(s,which);
+ $('note').textContent=which+'有记录的 '+s.matches+' 场单打，共 '+s.games+' 局。首局赢了 '+s.firstGameWins+' 次，第二局赢了 '+s.secondGameWins+' 次。最后只差 2 分的 '+s.tightGames+' 局里，我赢了 '+s.tightWins+' 局。';
 }
 document.querySelectorAll('[data-period]').forEach(b=>b.onclick=()=>setStats(b.dataset.period));setStats('year');
 const pt=(j,t)=>[190+101*t*Math.sin(Math.PI*j/3),137-101*t*Math.cos(Math.PI*j/3)];
@@ -208,6 +281,34 @@ for(let k=1;k<=5;k++)lines+='<polygon fill="none" stroke="#3b5064" points="'+val
 val.forEach((v,j)=>{const [x,y]=pt(j,1),[a,b]=pt(j,j%3?1.12:1.24);lines+='<path d="M190 137L'+x+' '+y+'" stroke="#354658"/><text x="'+a+'" y="'+(b+5)+'" text-anchor="'+(j%3===0?'middle':(j<3?'start':'end'))+'" font-weight="600" fill="#eef2f6">'+title[j]+' '+v+'</text>'});
 lines+='<polygon stroke="#cfff25" stroke-width="3" fill="#cfff25" fill-opacity=".16" points="'+val.map((v,j)=>pt(j,v/5)).join(' ')+'"/>';
 val.forEach((v,j)=>{const [a,b]=pt(j,v/5);lines+='<circle cx="'+a+'" cy="'+b+'" r="4.3" fill="#cfff25"/>'});$('radar').innerHTML=lines;
+function showTechnique(key) {
+ document.querySelectorAll('[data-topic]').forEach(button=>{
+  const selected=button.dataset.topic===key;
+  button.setAttribute('aria-pressed',String(selected));
+  $(button.getAttribute('aria-controls')).hidden=!selected;
+ });
+}
+document.querySelectorAll('[data-topic]').forEach(button=>{
+ button.onclick=()=>showTechnique(button.dataset.topic);
+});
+function outcomes(n,w){
+ return '<td><b>'+(w*100/n).toFixed(1)+'%</b><small>'+w+' 胜 '+(n-w)+' 负</small></td>';
+}
+function breakdown(data) {
+ return '<table><thead><tr><th>分组</th><th>单打胜率</th><th>局胜率</th></tr></thead><tbody>'+
+ data.map(row=>'<tr><th scope="row">'+row.label+'</th>'+outcomes(row.n,row.w)+outcomes(row.g,row.gw)+'</tr>').join('')+'</tbody></table>';
+}
+function showSplits(s,which){
+ $('splits').innerHTML='<summary>'+which+'的主客场与赛事表现</summary><h3>主客场</h3>'+breakdown(s.breakdown.venue)+
+ '<h3>赛事</h3>'+breakdown(s.breakdown.event)+'<p class="tiny">对手和赛事级别不同，分组数据只反映当期战绩。</p>';
+}
+{
+ const s=stats.year;
+ $('openers').innerHTML='<table><thead><tr><th>首局</th><th>场次</th><th>最终赢下比赛</th></tr></thead><tbody>'+
+ '<tr><th scope="row">先赢</th><td>'+s.firstGameWins+'</td>'+outcomes(s.firstGameWins,s.wins-s.comebacks)+'</tr>'+
+ '<tr><th scope="row">先输</th><td>'+(s.matches-s.firstGameWins)+'</td>'+outcomes(s.matches-s.firstGameWins,s.comebacks)+'</tr></tbody></table>';
+}
+
 const shareURL='https://mathsgo.github.io/rally-2026/';
 $('share').onclick=async()=>{
  if(navigator.share){try{await navigator.share({title:document.title,url:shareURL});return}catch(e){if(e.name==='AbortError')return}}
