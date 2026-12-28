@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a101a">
 <title>再来一板！我的 2026 乒乓球赛季</title>
-<meta name="description" content="17 个回合，74 秒。那天打到 20 平，赢下最后一球，我直接喊出了画面。">
+<meta name="description" content="14 个回合，68 秒。那天打到 20 平，赢下最后一球，我直接喊出了画面。">
 <meta property="og:title" content="再来一板！我的 2026 乒乓球赛季">
 <meta property="og:type" content="website">
-<meta property="og:description" content="从 20 平到 22 比 20，我一嗓子喊出了画面。17 个回合，记住这一年。">
+<meta property="og:description" content="从 20 平到 22 比 20，我一嗓子喊出了画面。14 个回合，记住这一年。">
 <meta property="og:image" content="https://mathsgo.github.io/rally-2026/poster.jpg">
 <meta property="og:url" content="https://mathsgo.github.io/rally-2026/">
 <meta name="robots" content="noindex,nofollow">
@@ -72,21 +72,63 @@ h1{margin:9px 0 11px;font-size:1.75rem}#chapters{display:grid;grid-template-colu
 footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}#radar{max-width:380px}}
 @media(max-width:365px){.brand{font-size:.875rem}.meta{gap:6px;font-size:.8rem}#chapters{column-gap:8px}.chapter{gap:6px}.chapter b{font-size:.85rem}.links a{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#numbers{border-top:1px solid var(--line);margin-top:30px;scroll-margin:20px;padding:35px 0 28px;gap:8%}
+#numbers p.fine{font-size:.875rem}
+#bars .row{margin:8px 0 12px}
+#bars .row strong{font-size:clamp(1.7rem,2.4vw,2.1rem)}
+#bars .row .rail{height:7px}
+#bars .row:nth-child(2) i{background-color:#58dbe3}
+#radar{margin:10px auto 4px;max-width:426px}
+.more{color:var(--green);font-weight:bold;font-size:.95rem;display:block;text-align:center;padding:5px}
+#focus{margin:0 auto}
+#focus p+p{margin-top:9px}
+#focus>button{display:block;width:100%}
+#footwork{padding:34px 0 25px;scroll-margin:5px}
+#footwork strong{font-weight:bold;color:var(--green);white-space:nowrap}
+.moves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.moves button{display:block;text-align:left;overflow:hidden}
+.moves img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.moves b{display:flex;align-items:center;gap:12px;padding:13px 0 6px}
+.moves b:before{content:'';border-block:6px solid transparent;border-left:9px solid var(--green)}
+.moves i{font:700 .94rem/1.3 Consolas,monospace;color:var(--green)}
+.moves button:hover,.replay:hover,.more:hover{color:white;text-decoration:underline}
+.next .replay{margin:0 0 0 1.4rem}
+@media(min-width:761px){#chapters{margin-top:15px}.chapter{padding:6px 0;min-height:39px}}
+@media(min-width:761px) and (max-width:1100px){
+.hero{grid-template-columns:1fr}
+.story{display:grid;grid-template-columns:1fr 1.15fr;column-gap:20px;align-items:center}
+.story>p,.story>h1,.story>.eyebrow{grid-column:1}
+#chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;grid-column:2;grid-row:1/4;margin:0}
+.chapter{gap:7px}.chapter b{font-size:.9rem}.chapter:after{display:none}
+#numbers{gap:4%}.moves{gap:12px}.moves b{gap:7px;font-size:.93rem}
+}
+@media(max-width:760px){
+#numbers{padding:26px 0;margin-top:13px}
+#footwork{padding:25px 0 18px}.moves{display:block;margin-top:16px}
+.moves button{display:flex;align-items:center;gap:15px;width:100%;padding:10px 0;border-top:1px solid var(--line)}
+.moves img{width:39%}.moves b{display:block;flex:1;font-size:.96rem;padding:0}
+.moves b:before{display:none}.moves i{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.moves i:before{content:'';border-block:6px solid transparent;border-left:9px solid var(--green)}
+.next .replay{display:flex;margin:9px 0 0}.tabs button{flex:1}
+}
+@media(max-width:365px){.moves b{font-size:.875rem}.moves button{gap:10px}#bars .row small{margin-left:5px;font-size:.81rem}#bars .flex{gap:4px}#bars .row strong{font-size:1.55rem}}
+@media(max-width:365px){footer{flex-direction:column;justify-content:center;gap:8px}nav .links{gap:9px}nav .links a{display:block;font-size:.8rem}#share{font-size:.8rem;gap:4px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav><a class="brand" href="#watch" aria-label="回到集锦"><svg viewBox="0 0 52 32" aria-hidden="true"><g fill="#cfff25"><path d="M5 8h20l-5 5H0zM10 17h9l-5 5H5z"/><circle cx="34" cy="16" r="13"/></g><path d="M31 8a9 9 0 0 0-5 7" fill="none" stroke="#0a101a" stroke-width="2.8" stroke-linecap="round"/></svg>RALLY <i>2026</i></a>
-<div class="links"><a href="#numbers">比赛数据</a><button type="button" id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14 21 3m-8 0h8v8M9 5H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>分享</button></div></nav>
+<div class="links"><a href="#numbers">全年战绩</a><button type="button" id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14 21 3m-8 0h8v8M9 5H4a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>分享</button></div></nav>
 <main>
 <section class="hero" id="watch">
 <div>
 <div class="screen">
-<video id="film" playsinline webkit-playsinline x5-playsinline controls preload="metadata" poster="poster.jpg" src="rally.mp4" aria-label="再来一板，我的 2026 乒乓球集锦"></video>
+<video id="film" playsinline webkit-playsinline x5-playsinline controls preload="metadata" poster="poster.jpg" src="rally.mp4?v=3" aria-label="再来一板，我的 2026 乒乓球集锦"></video>
 <button type="button" id="cover" aria-label="播放完整集锦"><img src="poster.jpg" alt="再来一板 · 2026 年升降级赛点后的呐喊" width="1280" height="720"><span class="badge"><span></span><b>播放集锦</b></span></button>
 </div>
-<div class="meta"><b>17 个回合</b><i></i>01:14<i></i>赛场原声<button id="restart">从头播放</button></div>
-<div id="issue" role="status" hidden>当前浏览器没能直接播放。<a href="rally.mp4">打开视频</a></div>
+<div class="meta"><b>14 个回合</b><i></i>01:08<i></i>赛场原声<button id="restart">从头播放</button></div>
+<div id="issue" role="status" hidden>当前浏览器没能直接播放。<a href="rally.mp4?v=3">打开视频</a></div>
 </div>
 <div class="story">
 <div class="eyebrow">MY SEASON &nbsp; / &nbsp; 2026</div>
@@ -94,31 +136,41 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}#radar{max-width:
 <p>四月的升降级赛，第二局打到 20 平。连拿两分之后，我跑出了镜头。还好，手机把那一声录下来了。</p>
 <div id="chapters" aria-label="跳到精彩回合"></div>
 </div></section>
-<section id="focus"><img src="line.jpg" width="1120" height="480" loading="lazy" alt="同一侧机位记录的三个时刻，来球、正手迎击、球在另一端的底角弹起" style="height:auto">
-<div><div class="eyebrow">DOWN THE LINE</div><h2>原来，我也会变直线。</h2>
-<p>总觉得一打比赛，我就忘了换落点。直到把这一球放慢了看。对方拿到赛点，发斜线到我的正手，我迎上去，顺着边线打到了他的反手底角。</p>
+<section id="numbers" aria-label="赛季战绩和能力雷达">
+<div>
+<div class="eyebrow">SEASON STATS &nbsp; / &nbsp; 2026</div>
+<h2>我的 42 场单打</h2>
+<p>14 张记分表里，我赢了 9 场。其中有 4 场，都是先丢一局，再连扳两局。</p>
+<div class="tabs" role="group" aria-label="选择统计时段"><button data-period="year" aria-pressed="true">全年</button><button data-period="first" aria-pressed="false">上半年</button><button data-period="second" aria-pressed="false">下半年</button></div>
+<div aria-live="polite" aria-atomic="true"><div id="bars"></div><p class="fine" id="note"></p></div>
+</div>
+<div class="skills"><div class="eyebrow">PLAYER PROFILE</div><h2>我的六维能力雷达</h2>
+<p>根据比赛选段做的主观评价，每项满分 5 分。</p>
+<svg id="radar" viewBox="0 0 380 275" role="img" aria-label="录像主观自评，满分五分。发球三、接发二、正手进攻三、反手进攻二、步法还原二、战术选择三。"></svg>
+<a class="more" href="#footwork">看我的步伐回放 ↓</a></div>
+</section>
+<section id="focus"><button data-jump="21.1" aria-label="从 21 秒看慢放和底角特写"><img src="line.jpg?v=3" width="1280" height="720" loading="lazy" alt="蓝线标出斜线来球，黄绿色标出正手回球线路，左下角放大了反手底角" style="height:auto"></button>
+<div><div class="eyebrow">DOWN THE LINE &nbsp; / &nbsp; 00:18</div>
+<h2>这板直线是怎么打的？</h2>
+<p>不记得我是蒙的，还是当时主动想变直线。</p>
+<p>我鲜有落点意识，比赛老忘记变线。偏偏对方拿到赛点，我这一板就奔着他的反手底角去了。</p>
 <button class="replay" data-jump="18.5">看原速和慢放</button>
 </div></section>
-<section id="numbers">
-<div>
-<div class="eyebrow">MATCH NOTES</div>
-<h2>同一个晚上，两场单打。</h2>
-<p>11 月 2 日，我把这两场的 157 分逐分看了一遍。自己发球和接别人发球，差距到底有多大？</p>
-<div class="tabs" aria-label="选择统计样本"><button data-sample="0">两场合计</button><button data-sample="1">样本一</button><button data-sample="2">样本二</button></div>
-<div id="bars" aria-live="polite"></div>
-<p class="fine" id="note"></p>
-</div>
-<div class="skills"><div class="eyebrow">PLAYER PROFILE</div><h2>我的六项自评</h2>
-<svg id="radar" viewBox="0 0 380 275" role="img" aria-label="五档自评，发球三、接发二、正手进攻三、反手进攻二、步法还原二、战术选择三"></svg>
-<p class="fine">按比赛录像分五档，给下次训练排个顺序。我最想练的是扑完正手，还能及时回到反手。</p></div>
-</section>
-<div class="next"><b>下一场</b>正手短球继续挑。挑完，别忘了还有第四板。</div>
+<section id="footwork">
+<div class="eyebrow">FOOTWORK</div><h2>看我步伐灵活吧？</h2>
+<p>我要是能给对手这么大角度，他们指定没招。<strong>加强落点意识！</strong></p>
+<div class="moves">
+<button data-jump="10.1667"><img src="wings.jpg" alt="" width="640" height="360" loading="lazy"><b><i>00:10</i>两翼来回跑</b></button>
+<button data-jump="26"><img src="recover.jpg" alt="" width="640" height="360" loading="lazy"><b><i>00:26</i>扑正手，再回位</b></button>
+<button data-jump="30.0333"><img src="counter.jpg" alt="" width="640" height="360" loading="lazy"><b><i>00:30</i>救回大角，再反攻</b></button>
+</div></section>
+<div class="next"><b>下一场</b>反手连压几板，等对面站住了，试试突然变直线。<button data-jump="43.9667" class="replay">看这几板反手</button></div>
 </main><footer><span>2026 &nbsp; / &nbsp; 我的乒乓球赛季</span><button data-jump="10.1667">再看一次两翼扑救</button></footer>
 </div><div id="notice" role="status"></div>
 <script>
 const $=id=>document.getElementById(id);
-const video=$('film'),cover=$('cover'),chapters=[[0,'赛点呐喊'],[5.1333,'连续正手'],[10.1667,'两翼扑救'],[18.5,'直线救赛点'],[24.1,'正手短挑打'],[36.0333,'两面抢攻']];
-const tm=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0');
+const video=$('film'),cover=$('cover'),chapters=[[0.0, "赛点呐喊"], [5.1333, "听听 D09C"], [10.1667, "两翼扑救"], [18.5, "直线救赛点"], [26.0, "扑完再攻"], [37.0667, "正手短挑打"], [43.9667, "反手压制"], [53.5333, "再打直线"]];
+const tm=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor((t+.04)%60)).padStart(2,'0');
 let waiting=null;
 function play(t,scroll=true){
  cover.hidden=true;
@@ -136,13 +188,19 @@ cover.onclick=()=>play(0,false);$('restart').onclick=()=>play(0);
 chapters.forEach(([t,s],i)=>{const b=document.createElement('button');b.className='chapter'+(i?'':' active');b.innerHTML='<i>'+tm(t)+'</i><b>'+s+'</b>';b.onclick=()=>play(t);$('chapters').append(b)});
 video.ontimeupdate=()=>Array.from($('chapters').children).forEach((el,j)=>el.classList.toggle('active',video.currentTime+.02>=chapters[j][0]&&(!chapters[j+1]||video.currentTime+.02<chapters[j+1][0])));
 document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>play(Number(b.dataset.jump)));
-const stats=[[[40,80],[28,77],'得分率按整个回合计算，包括发球、接发失误和后续相持。这里只统计这两场。'],[[14,35],[15,36],'这场我发了 35 个球，对方全部接了回来。下一板，我得先站好。'],[[26,45],[13,41],'这场自己发球时拿了过半的分，接发轮只赢了不到三分之一。']];
-function setStats(i){
- document.querySelectorAll('[data-sample]').forEach((el,n)=>el.setAttribute('aria-pressed',String(n===i)));
- $('bars').innerHTML=stats[i].slice(0,2).map(([m,n],k)=>{let pct=(100*m/n).toFixed(1)+'%';return '<div class="row"><div class="flex"><div><b>'+(k?'我接发':'我发球')+'</b><small>'+m+' / '+n+' 分</small></div><strong>'+pct+'</strong></div><div class="rail"><i style="width:'+pct+'"></i></div></div>'}).join('');
- $('note').textContent=stats[i][2];
+const stats={"year":{"matches":42,"wins":9,"games":98,"gameWins":28,"deciding":14,"decidingWins":4,"comebacks":4,"firstGameWins":7,"secondGameWins":17,"opponents":29,"sheets":14},"first":{"matches":21,"wins":3,"games":49,"gameWins":12,"deciding":7,"decidingWins":1,"comebacks":1,"firstGameWins":3,"secondGameWins":8,"opponents":18,"sheets":7},"second":{"matches":21,"wins":6,"games":49,"gameWins":16,"deciding":7,"decidingWins":3,"comebacks":3,"firstGameWins":4,"secondGameWins":9,"opponents":19,"sheets":7}};
+function setStats(period){
+ const s=stats[period];
+ document.querySelectorAll('[data-period]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.period===period)));
+ const records=[['单打胜率',s.wins,s.matches],['局胜率',s.gameWins,s.games],['决胜局胜率',s.decidingWins,s.deciding]];
+ $('bars').innerHTML=records.map(([name,m,n])=>{
+  const pct=(100*m/n).toFixed(1)+'%';
+  return '<div class="row"><div class="flex"><div><b>'+name+'</b><small>'+m+' 胜 '+(n-m)+' 负</small></div><strong>'+pct+'</strong></div><div class="rail" aria-hidden="true"><i style="width:'+pct+'"></i></div></div>';
+ }).join('');
+ const which={year:'全年',first:'上半年',second:'下半年'}[period];
+ $('note').textContent=which+'有记录的 '+s.matches+' 场单打，共 '+s.games+' 局。首局赢了 '+s.firstGameWins+' 次，第二局赢了 '+s.secondGameWins+' 次。';
 }
-document.querySelectorAll('[data-sample]').forEach((b,i)=>b.onclick=()=>setStats(i));setStats(0);
+document.querySelectorAll('[data-period]').forEach(b=>b.onclick=()=>setStats(b.dataset.period));setStats('year');
 const pt=(j,t)=>[190+101*t*Math.sin(Math.PI*j/3),137-101*t*Math.cos(Math.PI*j/3)];
 const val=[3,2,3,2,2,3],title=['发球','接发','正手进攻','反手进攻','步法还原','战术选择'];
 let lines='';
